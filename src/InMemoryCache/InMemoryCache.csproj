@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <PackageId>InMemoryCache</PackageId>
+    <Description>A thread-safe in-memory cache with LRU eviction and TTL expiry.</Description>
+    <Authors>Oumaima El Alaoui</Authors>
+    <PackageTags>cache;lru;ttl;in-memory;concurrency</PackageTags>
+  </PropertyGroup>
+
+</Project>
